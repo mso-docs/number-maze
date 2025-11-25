@@ -1,0 +1,21 @@
+{
+  "name": "number-maze",
+  "version": "1.0.0",
+  "description": "An action maze chase game where you play as Number 2, collecting dots and avoiding evil shapes",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "npx http-server -p 8000 -o",
+    "dev": "npx http-server -p 8000 -o"
+  },
+  "keywords": [
+    "game",
+    "maze",
+    "chase",
+    "javascript",
+    "canvas",
+    "action"
+  ],
+  "author": "",
+  "license": "MIT"
+}
